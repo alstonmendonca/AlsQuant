@@ -1,0 +1,9 @@
+{
+  "name": "quantclone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "electron": "cd frontend && npm run electron"
+  }
+}
